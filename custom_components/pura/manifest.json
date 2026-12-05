@@ -4,6 +4,9 @@
   "after_dependencies": [
     "bluetooth"
   ],
+  "categories": [
+    "appliances_cleaning"
+  ],
   "codeowners": [
     "@natekspencer"
   ],

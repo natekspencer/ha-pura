@@ -1,7 +1,7 @@
 <!-- BEGIN AUTO-GENERATED HEADER -->
 
 [![Release](https://img.shields.io/github/v/release/natekspencer/ha-pura?style=for-the-badge)](https://github.com/natekspencer/ha-pura/releases)
-[![HACS Badge](https://img.shields.io/badge/HACS-default-41BDF5.svg?style=for-the-badge)](https://github.com/hacs/integration)
+[![Marketplace Badge](https://img.shields.io/badge/Marketplace-catalog-41BDF5.svg?style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-pura&category=integration)
 [![Buy Me A Coffee/Beer](https://img.shields.io/badge/Buy_Me_A_☕/🍺-F16061?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=grey)](https://ko-fi.com/natekspencer)
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_💜-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=grey)](https://github.com/sponsors/natekspencer)
 [![GitHub Stars](https://img.shields.io/github/stars/natekspencer/ha-pura?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/natekspencer/ha-pura)
@@ -22,18 +22,22 @@ Home Assistant integration for Pura smart fragrance diffusers.
 
 <!-- BEGIN AUTO-GENERATED INSTALLATION -->
 
+<!-- ha-marketplace:exclude-start -->
+
 ## ⬇️ Installation
 
-### HACS (Recommended)
+### Marketplace (Recommended)
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=natekspencer&repository=ha-pura&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-pura&category=integration)
 
-This integration is available in the default [HACS](https://hacs.xyz/) repository.
+This integration is available in the Home Assistant Marketplace.
 
-1. Use the **My Home Assistant** badge above, or from within Home Assistant, click on **HACS**
-2. Search for `Pura` and click on the appropriate repository
-3. Click **DOWNLOAD**
-4. Restart Home Assistant
+1. Use the **My Home Assistant** badge above, or in Home Assistant go to **Settings** > **Marketplace**
+2. Search for `Pura` and select it
+3. Select **Install**
+4. Restart Home Assistant if prompted
+
+> ℹ️ On Home Assistant versions before 2026.11, install it through [HACS](https://hacs.xyz/), where it's in the default repository. The badge above only works on 2026.11 or later.
 
 ### Manual
 
@@ -43,7 +47,9 @@ If you prefer manual installation:
 2. Copy the `custom_components/pura` folder to your Home Assistant `custom_components` directory
 3. Restart Home Assistant
 
-> ⚠️ Manual installation will not provide automatic update notifications. HACS installation is recommended unless you have a specific need.
+> ⚠️ Manual installation will not provide automatic update notifications. Marketplace installation is recommended unless you have a specific need.
+
+<!-- ha-marketplace:exclude-end -->
 
 ## ➕ Setup
 
@@ -153,7 +159,7 @@ The card shows each fragrance slot as a vial filled to the percentage left. When
 
 The card finds the device's entities on its own, so renamed entities keep working.
 
-> ℹ️ If you use sabourinj's card from HACS, it keeps working alongside this one. To switch, change `custom:pura-card` to `custom:pura-diffuser` and check your options, since some differ. You can then remove the HACS card and its dashboard resource.
+> ℹ️ If you use sabourinj's card from the Marketplace (formerly HACS), it keeps working alongside this one. To switch, change `custom:pura-card` to `custom:pura-diffuser` and check your options, since some differ. You can then remove that card and its dashboard resource.
 
 ## 🎬 Actions
 
