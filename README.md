@@ -1,7 +1,7 @@
 <!-- BEGIN AUTO-GENERATED HEADER -->
 
 [![Release](https://img.shields.io/github/v/release/natekspencer/ha-pura?style=for-the-badge)](https://github.com/natekspencer/ha-pura/releases)
-[![Marketplace Badge](https://img.shields.io/badge/Marketplace-catalog-41BDF5.svg?style=for-the-badge)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-pura&category=integration)
+[![Marketplace Badge](https://img.shields.io/badge/Marketplace-catalog-41BDF5.svg?style=for-the-badge)](https://my.home-assistant.io/redirect/hacs_repository/?owner=natekspencer&repository=ha-pura&category=integration)
 [![Buy Me A Coffee/Beer](https://img.shields.io/badge/Buy_Me_A_☕/🍺-F16061?style=for-the-badge&logo=ko-fi&logoColor=white&labelColor=grey)](https://ko-fi.com/natekspencer)
 [![Sponsor on GitHub](https://img.shields.io/badge/Sponsor_💜-6f42c1?style=for-the-badge&logo=github&logoColor=white&labelColor=grey)](https://github.com/sponsors/natekspencer)
 [![GitHub Stars](https://img.shields.io/github/stars/natekspencer/ha-pura?style=for-the-badge&logo=github&label=Star&color=yellow)](https://github.com/natekspencer/ha-pura)
@@ -28,7 +28,7 @@ Home Assistant integration for Pura smart fragrance diffusers.
 
 ### Marketplace (Recommended)
 
-[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=natekspencer&repository=ha-pura&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=natekspencer&repository=ha-pura&category=integration)
 
 This integration is available in the Home Assistant Marketplace.
 
@@ -37,7 +37,7 @@ This integration is available in the Home Assistant Marketplace.
 3. Select **Install**
 4. Restart Home Assistant if prompted
 
-> ℹ️ On Home Assistant versions before 2026.11, install it through [HACS](https://hacs.xyz/), where it's in the default repository. The badge above only works on 2026.11 or later.
+> ℹ️ Requires Home Assistant 2026.10 or later. On versions before 2026.11, set up [HACS](https://hacs.xyz/docs/use/) first. The badge then opens HACS instead: search for `Pura` in HACS, select **Download**, and restart Home Assistant.
 
 ### Manual
 
