@@ -1,0 +1,280 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Autentifikatu berriro integrazioa",
+        "data": {
+          "username": "Erabiltzaile-izena",
+          "password": "Pasahitza"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Ezin izan da konektatu",
+      "invalid_auth": "Autentifikazio baliogabea",
+      "unknown": "Ustekabeko errorea"
+    },
+    "abort": {
+      "already_configured": "Kontua dagoeneko konfiguratuta dago",
+      "reauth_successful": "Berriro autentifikatu da"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "update_interval": "Eguneratze-tartea"
+        },
+        "data_description": {
+          "update_interval": "Pura APIari zenbatero galdetu (segundotan)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "bay_1_low_fragrance": {
+        "name": "Lurrin gutxi 1. zirrikituan"
+      },
+      "bay_2_low_fragrance": {
+        "name": "Lurrin gutxi 2. zirrikituan"
+      },
+      "bay_3_low_fragrance": {
+        "name": "Lurrin gutxi 3. zirrikituan"
+      },
+      "bay_4_low_fragrance": {
+        "name": "Lurrin gutxi 4. zirrikituan"
+      },
+      "connected": {
+        "name": "Konektatuta"
+      },
+      "lid": {
+        "name": "Estalkia"
+      },
+      "low_fragrance": {
+        "name": "Lurrin gutxi"
+      }
+    },
+    "calendar": {
+      "schedule": {
+        "name": "Pura"
+      }
+    },
+    "light": {
+      "nightlight": {
+        "name": "Gaueko argia"
+      }
+    },
+    "select": {
+      "fragrance": {
+        "name": "Lurrina",
+        "state": {
+          "off": "Itzalita",
+          "slot_1": "1. zirrikitua",
+          "slot_2": "2. zirrikitua",
+          "slot_3": "3. zirrikitua",
+          "slot_4": "4. zirrikitua"
+        }
+      },
+      "intensity": {
+        "name": "Intentsitatea",
+        "state": {
+          "off": "Itzalita",
+          "gentle": "Leuna",
+          "subtle": "Apala",
+          "medium": "Ertaina",
+          "strong": "Indartsua",
+          "intense": "Bizia"
+        }
+      }
+    },
+    "sensor": {
+      "active_fragrance": {
+        "name": "Lurrin aktiboa",
+        "state": {
+          "none": "Bat ere ez"
+        }
+      },
+      "battery": {
+        "name": "Bateria"
+      },
+      "bay_1_fragrance": {
+        "name": "1. zirrikituko lurrina",
+        "state_attributes": {
+          "color": {
+            "name": "Kolorea"
+          }
+        }
+      },
+      "bay_1_fragrance_remaining": {
+        "name": "1. zirrikituan geratzen den lurrina"
+      },
+      "bay_1_installed": {
+        "name": "1. zirrikituko lurrina instalatu zen data"
+      },
+      "bay_1_runtime": {
+        "name": "1. zirrikituaren funtzionamendu-denbora"
+      },
+      "bay_2_fragrance": {
+        "name": "2. zirrikituko lurrina",
+        "state_attributes": {
+          "color": {
+            "name": "Kolorea"
+          }
+        }
+      },
+      "bay_2_fragrance_remaining": {
+        "name": "2. zirrikituan geratzen den lurrina"
+      },
+      "bay_2_installed": {
+        "name": "2. zirrikituko lurrina instalatu zen data"
+      },
+      "bay_2_runtime": {
+        "name": "2. zirrikituaren funtzionamendu-denbora"
+      },
+      "bay_3_fragrance": {
+        "name": "3. zirrikituko lurrina",
+        "state_attributes": {
+          "color": {
+            "name": "Kolorea"
+          }
+        }
+      },
+      "bay_3_fragrance_remaining": {
+        "name": "3. zirrikituan geratzen den lurrina"
+      },
+      "bay_3_installed": {
+        "name": "3. zirrikituko lurrina instalatu zen data"
+      },
+      "bay_3_runtime": {
+        "name": "3. zirrikituaren funtzionamendu-denbora"
+      },
+      "bay_4_fragrance": {
+        "name": "4. zirrikituko lurrina",
+        "state_attributes": {
+          "color": {
+            "name": "Kolorea"
+          }
+        }
+      },
+      "bay_4_fragrance_remaining": {
+        "name": "4. zirrikituan geratzen den lurrina"
+      },
+      "bay_4_installed": {
+        "name": "4. zirrikituko lurrina instalatu zen data"
+      },
+      "bay_4_runtime": {
+        "name": "4. zirrikituaren funtzionamendu-denbora"
+      },
+      "controller": {
+        "name": "Kontrolatzailea",
+        "state": {
+          "away": "Kanpoan",
+          "default": "Lehenetsia",
+          "schedule": "Programazioa",
+          "timer": "Tenporizadorea"
+        }
+      },
+      "fragrance": {
+        "name": "Lurrina",
+        "state_attributes": {
+          "color": {
+            "name": "Kolorea"
+          }
+        }
+      },
+      "fragrance_installed": {
+        "name": "Lurrina instalatu zen data"
+      },
+      "fragrance_remaining": {
+        "name": "Geratzen den lurrina"
+      },
+      "intensity": {
+        "name": "Haizagailuaren intentsitatea",
+        "state": {
+          "off": "Itzalita",
+          "low": "Apala",
+          "medium": "Ertaina",
+          "high": "Indartsua"
+        }
+      },
+      "last_active": {
+        "name": "Azken jarduera"
+      },
+      "last_connected": {
+        "name": "Azken konexioa"
+      },
+      "runtime": {
+        "name": "Funtzionamendu-denbora"
+      },
+      "timer": {
+        "name": "Tenporizadorea"
+      }
+    },
+    "switch": {
+      "ambient_mode": {
+        "name": "Giro-modua"
+      },
+      "away_mode": {
+        "name": "Etxetik kanpo modua"
+      },
+      "diffusion_mode": {
+        "name": "Txandakatu lurrinak automatikoki"
+      }
+    }
+  },
+  "exceptions": {
+    "away_mode_active": {
+      "message": "Etxetik kanpo modua aktibo dago une honetan. Itzuli zure gunera edo desgaitu etxetik kanpo modua difusorea kontrolatzeko"
+    },
+    "fragrance_slot_empty": {
+      "message": "Ez dago lurrinik instalatuta {slot} zirrikituan"
+    },
+    "invalid_device": {
+      "message": "{name} gailuak ez du tenporizadoreak ezartzea onartzen"
+    },
+    "no_active_fragrance": {
+      "message": "Une honetan ez dago lurrin aktiborik. Hautatu lurrin bat intentsitatea doitu aurretik"
+    },
+    "no_fragrances_installed": {
+      "message": "Difusoreak ez du lurrinik"
+    },
+    "no_devices_found": {
+      "message": "Ezin izan dira tenporizadoreak abiarazi: ez da Pura gailu baliozkorik hautatu"
+    }
+  },
+  "services": {
+    "start_timer": {
+      "name": "Abiarazi tenporizadorea",
+      "description": "Abiarazi lurrin-tenporizadore bat.",
+      "fields": {
+        "area_id": {
+          "description": "Helburuko eremua edo eremuak. Eremu bat zehazten bada, eremu horretako Pura gailu guztiak hautatuko dira.",
+          "name": "Eremuen IDak"
+        },
+        "device_id": {
+          "description": "Helburuko gailua edo gailuak, Pura modeloen arabera iragazita.",
+          "name": "Gailuen IDak"
+        },
+        "slot": {
+          "description": "Lurrin erabilgarri baten zirrikitua. Utzi hutsik usain gehien geratzen zaion lurrina automatikoki hautatzeko.",
+          "name": "Zirrikitua"
+        },
+        "intensity": {
+          "description": "Lurrinaren intentsitatea. 1 txikiena da (leuna), eta 10 handiena (bizia).",
+          "name": "Intentsitatea"
+        },
+        "duration": {
+          "description": "Difusoreak zenbat denboraz funtzionatu behar duen.",
+          "name": "Iraupena"
+        }
+      }
+    }
+  }
+}
