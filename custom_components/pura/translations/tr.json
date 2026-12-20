@@ -1,0 +1,280 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "username": "Kullanıcı adı",
+          "password": "Parola"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Entegrasyonu Yeniden Doğrula",
+        "data": {
+          "username": "Kullanıcı adı",
+          "password": "Parola"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Bağlanılamadı",
+      "invalid_auth": "Geçersiz kimlik doğrulama",
+      "unknown": "Beklenmeyen hata"
+    },
+    "abort": {
+      "already_configured": "Hesap zaten yapılandırılmış",
+      "reauth_successful": "Yeniden kimlik doğrulama başarılı oldu"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "update_interval": "Güncelleme aralığı"
+        },
+        "data_description": {
+          "update_interval": "Pura API'sinin ne sıklıkla yoklanacağı (saniye)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "bay_1_low_fragrance": {
+        "name": "Yuva 1 düşük koku"
+      },
+      "bay_2_low_fragrance": {
+        "name": "Yuva 2 düşük koku"
+      },
+      "bay_3_low_fragrance": {
+        "name": "Yuva 3 düşük koku"
+      },
+      "bay_4_low_fragrance": {
+        "name": "Yuva 4 düşük koku"
+      },
+      "connected": {
+        "name": "Bağlı"
+      },
+      "lid": {
+        "name": "Kapak"
+      },
+      "low_fragrance": {
+        "name": "Düşük koku"
+      }
+    },
+    "calendar": {
+      "schedule": {
+        "name": "Pura"
+      }
+    },
+    "light": {
+      "nightlight": {
+        "name": "Gece lambası"
+      }
+    },
+    "select": {
+      "fragrance": {
+        "name": "Koku",
+        "state": {
+          "off": "Kapalı",
+          "slot_1": "Yuva 1",
+          "slot_2": "Yuva 2",
+          "slot_3": "Yuva 3",
+          "slot_4": "Yuva 4"
+        }
+      },
+      "intensity": {
+        "name": "Yoğunluk",
+        "state": {
+          "off": "Kapalı",
+          "gentle": "Nazik",
+          "subtle": "Hafif",
+          "medium": "Orta",
+          "strong": "Güçlü",
+          "intense": "Yoğun"
+        }
+      }
+    },
+    "sensor": {
+      "active_fragrance": {
+        "name": "Etkin koku",
+        "state": {
+          "none": "Yok"
+        }
+      },
+      "battery": {
+        "name": "Pil"
+      },
+      "bay_1_fragrance": {
+        "name": "Yuva 1 kokusu",
+        "state_attributes": {
+          "color": {
+            "name": "Renk"
+          }
+        }
+      },
+      "bay_1_fragrance_remaining": {
+        "name": "Yuva 1 kalan koku"
+      },
+      "bay_1_installed": {
+        "name": "Yuva 1 takılı"
+      },
+      "bay_1_runtime": {
+        "name": "Yuva 1 çalışma süresi"
+      },
+      "bay_2_fragrance": {
+        "name": "Yuva 2 kokusu",
+        "state_attributes": {
+          "color": {
+            "name": "Renk"
+          }
+        }
+      },
+      "bay_2_fragrance_remaining": {
+        "name": "Yuva 2 kalan koku"
+      },
+      "bay_2_installed": {
+        "name": "Yuva 2 takılı"
+      },
+      "bay_2_runtime": {
+        "name": "Yuva 2 çalışma süresi"
+      },
+      "bay_3_fragrance": {
+        "name": "Yuva 3 kokusu",
+        "state_attributes": {
+          "color": {
+            "name": "Renk"
+          }
+        }
+      },
+      "bay_3_fragrance_remaining": {
+        "name": "Yuva 3 kalan koku"
+      },
+      "bay_3_installed": {
+        "name": "Yuva 3 takılı"
+      },
+      "bay_3_runtime": {
+        "name": "Yuva 3 çalışma süresi"
+      },
+      "bay_4_fragrance": {
+        "name": "Yuva 4 kokusu",
+        "state_attributes": {
+          "color": {
+            "name": "Renk"
+          }
+        }
+      },
+      "bay_4_fragrance_remaining": {
+        "name": "Yuva 4 kalan koku"
+      },
+      "bay_4_installed": {
+        "name": "Yuva 4 takılı"
+      },
+      "bay_4_runtime": {
+        "name": "Yuva 4 çalışma süresi"
+      },
+      "controller": {
+        "name": "Denetleyici",
+        "state": {
+          "away": "Uzakta",
+          "default": "Varsayılan",
+          "schedule": "Program",
+          "timer": "Zamanlayıcı"
+        }
+      },
+      "fragrance": {
+        "name": "Koku",
+        "state_attributes": {
+          "color": {
+            "name": "Renk"
+          }
+        }
+      },
+      "fragrance_installed": {
+        "name": "Takılı koku"
+      },
+      "fragrance_remaining": {
+        "name": "Kalan koku"
+      },
+      "intensity": {
+        "name": "Fan yoğunluğu",
+        "state": {
+          "off": "Kapalı",
+          "low": "Hafif",
+          "medium": "Orta",
+          "high": "Güçlü"
+        }
+      },
+      "last_active": {
+        "name": "Son etkinlik"
+      },
+      "last_connected": {
+        "name": "Son bağlantı"
+      },
+      "runtime": {
+        "name": "Çalışma süresi"
+      },
+      "timer": {
+        "name": "Zamanlayıcı"
+      }
+    },
+    "switch": {
+      "ambient_mode": {
+        "name": "Ortam modu"
+      },
+      "away_mode": {
+        "name": "Uzakta modu"
+      },
+      "diffusion_mode": {
+        "name": "Kokuları otomatik değiştir"
+      }
+    }
+  },
+  "exceptions": {
+    "away_mode_active": {
+      "message": "Uzakta modu şu anda etkin. Difüzörünüzü kontrol etmek için alanınıza dönün veya uzakta modunu devre dışı bırakın"
+    },
+    "fragrance_slot_empty": {
+      "message": "Yuva {slot} içinde takılı koku yok"
+    },
+    "invalid_device": {
+      "message": "{name} cihazı zamanlayıcı ayarlamayı desteklemiyor"
+    },
+    "no_active_fragrance": {
+      "message": "Şu anda etkin koku yok. Yoğunluğu ayarlamadan önce lütfen bir koku seçin"
+    },
+    "no_fragrances_installed": {
+      "message": "Difüzörde takılı koku yok"
+    },
+    "no_devices_found": {
+      "message": "Zamanlayıcı başlatılamadı - geçerli Pura cihazı hedeflenmedi"
+    }
+  },
+  "services": {
+    "start_timer": {
+      "name": "Zamanlayıcıyı başlat",
+      "description": "Bir koku zamanlayıcısı başlatır.",
+      "fields": {
+        "area_id": {
+          "description": "Hedeflenecek alan(lar). Bir alan belirtilirse o alandaki tüm Pura cihazları hedeflenir.",
+          "name": "Alan Kimlik(ler)i"
+        },
+        "device_id": {
+          "description": "Pura modellerine göre filtrelenen hedeflenecek cihaz(lar).",
+          "name": "Cihaz Kimlik(ler)i"
+        },
+        "slot": {
+          "description": "Kullanılabilir bir kokunun yuvası. En fazla kokusu kalan yuvayı otomatik seçmek için boş bırakın.",
+          "name": "Yuva"
+        },
+        "intensity": {
+          "description": "Kokunun yoğunluğu. 1 en düşük (nazik), 10 en yüksek (yoğun) düzeydir.",
+          "name": "Yoğunluk"
+        },
+        "duration": {
+          "description": "Difüzörün ne kadar süre çalışacağı.",
+          "name": "Süre"
+        }
+      }
+    }
+  }
+}
