@@ -1,0 +1,280 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "data": {
+          "username": "Nome de utilizador",
+          "password": "Palavra-passe"
+        }
+      },
+      "reauth_confirm": {
+        "description": "Voltar a autenticar a integração",
+        "data": {
+          "username": "Nome de utilizador",
+          "password": "Palavra-passe"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Falha ao ligar",
+      "invalid_auth": "Autenticação inválida",
+      "unknown": "Erro inesperado"
+    },
+    "abort": {
+      "already_configured": "A conta já está configurada",
+      "reauth_successful": "A nova autenticação foi concluída com sucesso"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "update_interval": "Intervalo de atualização"
+        },
+        "data_description": {
+          "update_interval": "Com que frequência consultar a API da Pura (segundos)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "bay_1_low_fragrance": {
+        "name": "Pouca fragrância na ranhura 1"
+      },
+      "bay_2_low_fragrance": {
+        "name": "Pouca fragrância na ranhura 2"
+      },
+      "bay_3_low_fragrance": {
+        "name": "Pouca fragrância na ranhura 3"
+      },
+      "bay_4_low_fragrance": {
+        "name": "Pouca fragrância na ranhura 4"
+      },
+      "connected": {
+        "name": "Ligado"
+      },
+      "lid": {
+        "name": "Tampa"
+      },
+      "low_fragrance": {
+        "name": "Pouca fragrância"
+      }
+    },
+    "calendar": {
+      "schedule": {
+        "name": "Pura"
+      }
+    },
+    "light": {
+      "nightlight": {
+        "name": "Luz de presença"
+      }
+    },
+    "select": {
+      "fragrance": {
+        "name": "Fragrância",
+        "state": {
+          "off": "Desligado",
+          "slot_1": "Ranhura 1",
+          "slot_2": "Ranhura 2",
+          "slot_3": "Ranhura 3",
+          "slot_4": "Ranhura 4"
+        }
+      },
+      "intensity": {
+        "name": "Intensidade",
+        "state": {
+          "off": "Desligado",
+          "gentle": "Suave",
+          "subtle": "Discreta",
+          "medium": "Média",
+          "strong": "Forte",
+          "intense": "Intensa"
+        }
+      }
+    },
+    "sensor": {
+      "active_fragrance": {
+        "name": "Fragrância ativa",
+        "state": {
+          "none": "Nenhuma"
+        }
+      },
+      "battery": {
+        "name": "Bateria"
+      },
+      "bay_1_fragrance": {
+        "name": "Fragrância da ranhura 1",
+        "state_attributes": {
+          "color": {
+            "name": "Cor"
+          }
+        }
+      },
+      "bay_1_fragrance_remaining": {
+        "name": "Fragrância restante na ranhura 1"
+      },
+      "bay_1_installed": {
+        "name": "Ranhura 1 instalada"
+      },
+      "bay_1_runtime": {
+        "name": "Tempo de funcionamento da ranhura 1"
+      },
+      "bay_2_fragrance": {
+        "name": "Fragrância da ranhura 2",
+        "state_attributes": {
+          "color": {
+            "name": "Cor"
+          }
+        }
+      },
+      "bay_2_fragrance_remaining": {
+        "name": "Fragrância restante na ranhura 2"
+      },
+      "bay_2_installed": {
+        "name": "Ranhura 2 instalada"
+      },
+      "bay_2_runtime": {
+        "name": "Tempo de funcionamento da ranhura 2"
+      },
+      "bay_3_fragrance": {
+        "name": "Fragrância da ranhura 3",
+        "state_attributes": {
+          "color": {
+            "name": "Cor"
+          }
+        }
+      },
+      "bay_3_fragrance_remaining": {
+        "name": "Fragrância restante na ranhura 3"
+      },
+      "bay_3_installed": {
+        "name": "Ranhura 3 instalada"
+      },
+      "bay_3_runtime": {
+        "name": "Tempo de funcionamento da ranhura 3"
+      },
+      "bay_4_fragrance": {
+        "name": "Fragrância da ranhura 4",
+        "state_attributes": {
+          "color": {
+            "name": "Cor"
+          }
+        }
+      },
+      "bay_4_fragrance_remaining": {
+        "name": "Fragrância restante na ranhura 4"
+      },
+      "bay_4_installed": {
+        "name": "Ranhura 4 instalada"
+      },
+      "bay_4_runtime": {
+        "name": "Tempo de funcionamento da ranhura 4"
+      },
+      "controller": {
+        "name": "Controlador",
+        "state": {
+          "away": "Ausente",
+          "default": "Predefinido",
+          "schedule": "Agendamento",
+          "timer": "Temporizador"
+        }
+      },
+      "fragrance": {
+        "name": "Fragrância",
+        "state_attributes": {
+          "color": {
+            "name": "Cor"
+          }
+        }
+      },
+      "fragrance_installed": {
+        "name": "Fragrância instalada"
+      },
+      "fragrance_remaining": {
+        "name": "Fragrância restante"
+      },
+      "intensity": {
+        "name": "Intensidade da ventoinha",
+        "state": {
+          "off": "Desligado",
+          "low": "Discreta",
+          "medium": "Média",
+          "high": "Forte"
+        }
+      },
+      "last_active": {
+        "name": "Última atividade"
+      },
+      "last_connected": {
+        "name": "Última ligação"
+      },
+      "runtime": {
+        "name": "Tempo de funcionamento"
+      },
+      "timer": {
+        "name": "Temporizador"
+      }
+    },
+    "switch": {
+      "ambient_mode": {
+        "name": "Modo ambiente"
+      },
+      "away_mode": {
+        "name": "Modo ausente"
+      },
+      "diffusion_mode": {
+        "name": "Alternar fragrâncias automaticamente"
+      }
+    }
+  },
+  "exceptions": {
+    "away_mode_active": {
+      "message": "O modo ausente está ativo. Volta ao teu espaço ou desativa o modo ausente para controlares o difusor"
+    },
+    "fragrance_slot_empty": {
+      "message": "A ranhura {slot} não tem nenhuma fragrância instalada"
+    },
+    "invalid_device": {
+      "message": "O dispositivo {name} não suporta temporizadores"
+    },
+    "no_active_fragrance": {
+      "message": "Não há nenhuma fragrância ativa. Seleciona uma fragrância antes de ajustares a intensidade"
+    },
+    "no_fragrances_installed": {
+      "message": "O difusor não tem nenhuma fragrância"
+    },
+    "no_devices_found": {
+      "message": "Não foi possível iniciar o(s) temporizador(es) - não foi indicado nenhum dispositivo Pura válido"
+    }
+  },
+  "services": {
+    "start_timer": {
+      "name": "Iniciar temporizador",
+      "description": "Inicia um temporizador de fragrância.",
+      "fields": {
+        "area_id": {
+          "description": "A(s) área(s) alvo. Se for indicada uma área, todos os dispositivos Pura dessa área serão usados.",
+          "name": "ID(s) da(s) área(s)"
+        },
+        "device_id": {
+          "description": "O(s) dispositivo(s) alvo, filtrados por modelos Pura.",
+          "name": "ID(s) do(s) dispositivo(s)"
+        },
+        "slot": {
+          "description": "A ranhura de uma fragrância disponível. Deixa em branco para selecionar automaticamente a fragrância com mais aroma restante.",
+          "name": "Ranhura"
+        },
+        "intensity": {
+          "description": "A intensidade da fragrância. 1 é a mais baixa (suave) e 10 é a mais alta (intensa).",
+          "name": "Intensidade"
+        },
+        "duration": {
+          "description": "Durante quanto tempo o difusor deve funcionar.",
+          "name": "Duração"
+        }
+      }
+    }
+  }
+}
